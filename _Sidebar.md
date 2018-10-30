@@ -3,3 +3,5 @@
 [세부기획전](https://github.com/MMyungji/project-wemakeprice/wiki/semiCategory)
 
 [기획전](https://github.com/MMyungji/project-wemakeprice/wiki/category)
+
+[상품](https://github.com/MMyungji/project-wemakeprice/wiki/product)
