@@ -184,7 +184,7 @@ api/cart
 
 ```json
 {
-    error: 'database failure'
+    "error": "database failure"
 }
 ```
 
