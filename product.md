@@ -27,12 +27,8 @@ api/product/5bd5795f7a6d0c13be825493
         {
             "name": "[커플&주문제작] 세상에 단 하나뿐인 레터링 커플티",
             "price": 25900,
-            "img_url": [
-                "https://project-wemakeprice.s3.ap-northeast-2.amazonaws.com/1540716890007.png"
-            ],
-            "detail_url": [
-                "https://project-wemakeprice.s3.ap-northeast-2.amazonaws.com/1540716890393.png"
-            ]
+            "img_url":  "https://project-wemakeprice.s3.ap-northeast-2.amazonaws.com/1540716890007.png",
+            "detail_url": "https://project-wemakeprice.s3.ap-northeast-2.amazonaws.com/1540716890393.png"
         }
     ]
 }
