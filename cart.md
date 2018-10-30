@@ -17,7 +17,7 @@
 ```json
 {
     "product_idx" : "프로젝트 인덱스 값(String)",
-    "count" : 상품개수(Number)
+    "count" : "상품개수(Number)"
 }
 ```
 
@@ -136,7 +136,7 @@ api/cart
 
 ```json
 {
-    message : "delete success"
+    "message" : "delete success"
 }
 ```
 
@@ -144,7 +144,7 @@ api/cart
 
 ```json
 {
-    error : "Bad Request"
+    "error" : "Bad Request"
 }
 ```
 
