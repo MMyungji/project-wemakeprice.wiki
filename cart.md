@@ -17,7 +17,7 @@
 ```json
 {
     "product_idx" : "프로젝트 인덱스 값(String)",
-    "count" : "상품개수(Number)"
+    "count" : 상품개수(Number)
 }
 ```
 
@@ -26,7 +26,7 @@
 ```json
 {
     "product_idx" : "5bd57cb17a6d0c13be825499",
-    "count" : "2"
+    "count" : 2
 }
 ```
 
@@ -75,36 +75,28 @@ api/cart
     "message": "success",
     "result": [
         {
-            "product_name": "[서울] 레이첼 야마가타 내한공연",
-            "product_img": "https://project-wemakeprice.s3.ap-northeast-2.amazonaws.com/1540717741454.png",
-            "product_price": 99000,
-            "product_count": 2
+            "cart_idx": "5bd888a674b2d444ad5f367f",
+            "product_idx": "5bd57be67a6d0c13be825497",
+            "product_name": "휴대폰 커플 하드 케이스",
+            "product_img": "https://project-wemakeprice.s3.ap-northeast-2.amazonaws.com/1540717536658.png",
+            "product_price": 8900,
+            "product_count": 1
         },
         {
+            "cart_idx": "5bd8400f4019fb1f68a6b4f3",
+            "product_idx": "5bd57b737a6d0c13be825495",
             "product_name": "에드문 CR 34 커플링 실버커플링",
             "product_img": "https://project-wemakeprice.s3.ap-northeast-2.amazonaws.com/1540717427093.png",
             "product_price": 115000,
             "product_count": 3
         },
         {
+            "cart_idx": "5bd840014019fb1f68a6b4f2",
+            "product_idx": "5bd57b967a6d0c13be825496",
             "product_name": "짱구에디션 겨울 남녀수면파자마커플잠옷SET",
             "product_img": "https://project-wemakeprice.s3.ap-northeast-2.amazonaws.com/1540717456538.png",
             "product_price": 23800,
             "product_count": 3
-        }
-    ]
-}{
-    "message": "success",
-    "result": [
-        {
-            "name": "[커플&주문제작] 세상에 단 하나뿐인 레터링 커플티",
-            "price": 25900,
-            "img_url": [
-                "https://project-wemakeprice.s3.ap-northeast-2.amazonaws.com/1540716890007.png"
-            ],
-            "detail_url": [
-                "https://project-wemakeprice.s3.ap-northeast-2.amazonaws.com/1540716890393.png"
-            ]
         }
     ]
 }
@@ -144,7 +136,7 @@ api/cart
 
 ```json
 {
-    "message" : "delete success"
+    message : "delete success"
 }
 ```
 
@@ -152,7 +144,7 @@ api/cart
 
 ```json
 {
-    "error" : "Bad Request"
+    error : "Bad Request"
 }
 ```
 
