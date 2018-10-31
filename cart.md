@@ -75,28 +75,22 @@ api/cart
     "message": "success",
     "result": [
         {
-            "cart_idx": "5bd888a674b2d444ad5f367f",
-            "product_idx": "5bd57be67a6d0c13be825497",
-            "product_name": "휴대폰 커플 하드 케이스",
-            "product_img": "https://project-wemakeprice.s3.ap-northeast-2.amazonaws.com/1540717536658.png",
-            "product_price": 8900,
-            "product_count": 1
+            "check": true,
+            "cart_idx": "5bd9910620d1373b50dda007",
+            "product_idx": "5bd5795f7a6d0c13be825493",
+            "product_name": "[커플&주문제작] 세상에 단 하나뿐인 레터링 커플티",
+            "product_img": "https://project-wemakeprice.s3.ap-northeast-2.amazonaws.com/1540716890007.png",
+            "product_price": 25900,
+            "product_count": 2
         },
         {
-            "cart_idx": "5bd8400f4019fb1f68a6b4f3",
-            "product_idx": "5bd57b737a6d0c13be825495",
-            "product_name": "에드문 CR 34 커플링 실버커플링",
-            "product_img": "https://project-wemakeprice.s3.ap-northeast-2.amazonaws.com/1540717427093.png",
-            "product_price": 115000,
-            "product_count": 3
-        },
-        {
-            "cart_idx": "5bd840014019fb1f68a6b4f2",
-            "product_idx": "5bd57b967a6d0c13be825496",
-            "product_name": "짱구에디션 겨울 남녀수면파자마커플잠옷SET",
-            "product_img": "https://project-wemakeprice.s3.ap-northeast-2.amazonaws.com/1540717456538.png",
-            "product_price": 23800,
-            "product_count": 3
+            "check": true,
+            "cart_idx": "5bd98fce20d1373b50dda006",
+            "product_idx": "5bd57cb17a6d0c13be825499",
+            "product_name": "[서울] 레이첼 야마가타 내한공연",
+            "product_img": "https://project-wemakeprice.s3.ap-northeast-2.amazonaws.com/1540717741454.png",
+            "product_price": 99000,
+            "product_count": 15
         }
     ]
 }
@@ -167,6 +161,44 @@ api/cart
 ```json
 {
     "product_count" : "3(숫자)"
+}
+```
+
+### 응답 바디
+
+#### 수정 성공
+
+```json
+{
+    "message": "success"
+}
+```
+
+#### 수정 실패(장바구니_idx값이 존재하지 않을 때)
+
+```json
+{
+    "error": "database failure"
+}
+```
+
+## 장바구니 상품 체크박스 수정
+
+| 메소드 | 경로             | 짧은 설명                            |
+| ------ | ---------------- | ------------------------------------ |
+| PUT    | /cart/{cart_idx} | 장바구니에 담긴 상품의 체크박스 수정 |
+
+### 요청 헤더
+
+```
+없음
+```
+
+### 요청 바디(예시)
+
+```json
+{
+    "check" : "true or false(Boolean형)"
 }
 ```
 
