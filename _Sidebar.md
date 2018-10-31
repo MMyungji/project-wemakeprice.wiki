@@ -9,3 +9,5 @@
 [장바구니](https://github.com/MMyungji/project-wemakeprice/wiki/cart_contents)
 
 [검색](https://github.com/MMyungji/project-wemakeprice/wiki/search)
+
+[최근구매목록](https://github.com/MMyungji/project-wemakeprice/wiki/purchase)
