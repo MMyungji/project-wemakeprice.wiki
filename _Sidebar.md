@@ -8,3 +8,4 @@
 
 [장바구니](https://github.com/MMyungji/project-wemakeprice/wiki/cart_contents)
 
+[검색](https://github.com/MMyungji/project-wemakeprice/wiki/search)
