@@ -6,6 +6,5 @@
 
 [상품](https://github.com/MMyungji/project-wemakeprice/wiki/product)
 
-[장바구니](https://github.com/MMyungji/project-wemakeprice/wiki/cart)
+[장바구니](https://github.com/MMyungji/project-wemakeprice/wiki/cart_contents)
 
-[장바구니 결제](https://github.com/MMyungji/project-wemakeprice/wiki/cart_payment)
